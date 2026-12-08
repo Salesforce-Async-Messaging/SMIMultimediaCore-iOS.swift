@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SMIMultimediaCore",
-            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.3/SMIMultimediaCore-Release.xcframework.zip",
-            checksum: "d02d53e411efb1ce04f6d4477f6c1ba88f3c6df4a62732053eb1883956a890e4"
+            url: "https://salesforce-async-messaging.s3.amazonaws.com/public/ios/1.13.4/SMIMultimediaCore-Release.xcframework.zip",
+            checksum: "7bbc7b6e3345055cff4ad57a4c0f2973a095107a9d19b6d0745f12f05d8a9fd9"
         ),
         .target(
             name: "SMIMultimediaCoreWrapper",
